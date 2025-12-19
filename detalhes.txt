@@ -1,0 +1,11 @@
+CLP Panasonic FP0R-C16T
+IHM Panasonic GT01
+
+y0 mordaça
+y1 traçao filme
+
+inversor danfoss FC051 Microdrive ligacoes
+
+borne 20 com 18 jumper
+borne 33 saida clp Y0 ou Y1
+programar inversor para controle por pulso (par. 5-15 opcao 32)
